@@ -17,6 +17,12 @@ int main(){
     printf("size of short int is %hd\n",sizeof(b));
     printf("size of long int is %ld\n",sizeof(c));
     printf("size of long long int is %lld\n",sizeof(d));
+    printf("-------------------------\n");
+    printf("size of unsigned int is %d\n",sizeof(aa));
+    printf("size of unsigned short int is %hd\n",sizeof(bb));
+    printf("size of unsigned long int is %ld\n",sizeof(cc));
+    printf("size of unsigned long long int is %lld\n",sizeof(dd));
+    
     
     
     
