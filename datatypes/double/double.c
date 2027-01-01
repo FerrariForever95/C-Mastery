@@ -2,4 +2,6 @@
 double a=12345678.23456;
 int main(){
   printf("value of double is %ld",a);
+  printf("size of double is %d",sizeof(a));
 }
+
